@@ -1,0 +1,6 @@
+{
+  "name": "الحمد والشكر",
+  "description": "تطبيق قناة الحمد والشكر للاستماع إلى القرآن الكريم وتدبر آياته وتصفح فيديوهات وشورتات القناة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
