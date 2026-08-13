@@ -59,12 +59,13 @@ export const Navbar: React.FC<NavbarProps> = ({
             to="/"
             className="flex items-center gap-3 group focus:outline-none"
           >
-            <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-amber-500 to-amber-300 p-0.5 shadow-md group-hover:scale-105 transition-transform">
-              <div className="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-amber-400 font-bold font-quran text-xl">
-                ح
-              </div>
-            </div>
-
+            <div className="w-12 h-12 rounded-2xl overflow-hidden shadow-md group-hover:scale-105 transition-transform duration-300">
+  <img
+    src="./logo.jpg"
+    alt="شعار الحمد والشكر"
+    className="w-full h-full object-contain"
+  />
+</div>
             <div>
               <span className="text-xl sm:text-2xl font-bold font-quran tracking-tight text-amber-500 group-hover:text-amber-400 transition-colors">
                 الحمد والشكر
